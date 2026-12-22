@@ -1,0 +1,6 @@
+.lake/
+*.olean
+*.ilean
+.DS_Store
+proof-receipt.json
+__pycache__/
